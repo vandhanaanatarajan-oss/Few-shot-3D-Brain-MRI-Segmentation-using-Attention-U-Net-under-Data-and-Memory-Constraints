@@ -1,0 +1,55 @@
+# ─────────────────────────────────────────────
+#  MRBrainS13 Segmentation – Configuration
+# ─────────────────────────────────────────────
+
+# Paths
+data_root: "C:/Users/vandh/Downloads/mrbrains_project/mrbrains_project/data/raw/TrainingData"
+test_root: "C:/Users/vandh/Downloads/mrbrains_project/mrbrains_project/data/raw/TestData"
+log_dir:   "C:/Users/vandh/Downloads/mrbrains_project/mrbrains_project/logs"
+output_dir: "C:/Users/vandh/Downloads/mrbrains_project/mrbrains_project/outputs"
+
+# Dataset
+num_classes: 9
+label_type: "detailed"
+all_subject_ids: [1, 2, 3, 4, 5]
+
+# Patch sampling
+patch_size: [64, 64, 64]        # full size — fits comfortably
+num_patches_train: 8            # reduced from 16 for speed
+num_patches_val: 4
+batch_size: 2
+
+# Training
+epochs: 50
+lr: 0.0001
+weight_decay: 0.0001
+grad_clip: 1.0
+
+# Model
+model: "resunet3d"
+base_filters: 32                # was 32 → lighter model
+in_channels: 3
+
+# Loss
+loss: "combined"
+dice_weight: 0.5
+ce_weight: 0.5
+use_class_weights: false
+ignore_background: true
+
+# Inference
+sw_overlap: 0.5
+sw_batch_size: 4
+sw_mode: "gaussian"
+
+# Augmentation
+augmentation:
+  flip_prob: 0.5
+  affine_prob: 0.3
+  elastic_prob: 0.0             # DISABLED — most expensive
+  gamma_prob: 0.2
+  bias_field_prob: 0.0          # DISABLED — expensive
+  noise_prob: 0.2
+
+# Reproducibility
+seed: 42

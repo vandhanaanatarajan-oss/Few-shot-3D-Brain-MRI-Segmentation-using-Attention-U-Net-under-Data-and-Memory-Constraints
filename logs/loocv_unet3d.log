@@ -1,0 +1,435 @@
+[2026-05-05 01:21:19] INFO LOOCV – Device: cuda
+[2026-05-05 01:21:19] INFO LOOCV – Model : unet3d
+[2026-05-05 01:21:19] INFO LOOCV – Loss  : combined
+[2026-05-05 01:21:19] INFO LOOCV – 
+=======================================================
+[2026-05-05 01:21:19] INFO LOOCV – Fold  val=1  |  train=[2, 3, 4, 5]
+[2026-05-05 01:21:19] INFO LOOCV – =======================================================
+[2026-05-05 01:27:01] INFO LOOCV – Device: cuda
+[2026-05-05 01:27:01] INFO LOOCV – Model : unet3d
+[2026-05-05 01:27:01] INFO LOOCV – Loss  : combined
+[2026-05-05 01:27:01] INFO LOOCV – 
+=======================================================
+[2026-05-05 01:27:01] INFO LOOCV – Fold  val=1  |  train=[2, 3, 4, 5]
+[2026-05-05 01:27:01] INFO LOOCV – =======================================================
+[2026-05-05 01:28:53] INFO LOOCV – Device: cuda
+[2026-05-05 01:28:53] INFO LOOCV – Model : unet3d
+[2026-05-05 01:28:53] INFO LOOCV – Loss  : combined
+[2026-05-05 01:28:53] INFO LOOCV – 
+=======================================================
+[2026-05-05 01:28:53] INFO LOOCV – Fold  val=1  |  train=[2, 3, 4, 5]
+[2026-05-05 01:28:53] INFO LOOCV – =======================================================
+[2026-05-05 01:33:25] INFO LOOCV – Device: cuda
+[2026-05-05 01:33:25] INFO LOOCV – Model : unet3d
+[2026-05-05 01:33:25] INFO LOOCV – Loss  : combined
+[2026-05-05 01:33:25] INFO LOOCV – 
+=======================================================
+[2026-05-05 01:33:25] INFO LOOCV – Fold  val=1  |  train=[2, 3, 4, 5]
+[2026-05-05 01:33:25] INFO LOOCV – =======================================================
+[2026-05-05 01:34:37] INFO LOOCV – Device: cuda
+[2026-05-05 01:34:37] INFO LOOCV – Model : unet3d
+[2026-05-05 01:34:37] INFO LOOCV – Loss  : combined
+[2026-05-05 01:34:37] INFO LOOCV – 
+=======================================================
+[2026-05-05 01:34:37] INFO LOOCV – Fold  val=1  |  train=[2, 3, 4, 5]
+[2026-05-05 01:34:37] INFO LOOCV – =======================================================
+[2026-05-05 01:35:23] INFO LOOCV – Device: cuda
+[2026-05-05 01:35:23] INFO LOOCV – Model : unet3d
+[2026-05-05 01:35:23] INFO LOOCV – Loss  : combined
+[2026-05-05 01:35:23] INFO LOOCV – 
+=======================================================
+[2026-05-05 01:35:23] INFO LOOCV – Fold  val=1  |  train=[2, 3, 4, 5]
+[2026-05-05 01:35:23] INFO LOOCV – =======================================================
+[2026-05-05 01:38:51] INFO LOOCV – Device: cuda
+[2026-05-05 01:38:51] INFO LOOCV – Model : unet3d
+[2026-05-05 01:38:51] INFO LOOCV – Loss  : combined
+[2026-05-05 01:38:51] INFO LOOCV – 
+=======================================================
+[2026-05-05 01:38:51] INFO LOOCV – Fold  val=1  |  train=[2, 3, 4, 5]
+[2026-05-05 01:38:51] INFO LOOCV – =======================================================
+[2026-05-05 01:38:51] INFO LOOCV –   Model: unet3d | params: 22.58M
+[2026-05-05 01:42:51] INFO LOOCV – Device: cuda
+[2026-05-05 01:42:51] INFO LOOCV – Model : unet3d
+[2026-05-05 01:42:51] INFO LOOCV – Loss  : combined
+[2026-05-05 01:42:51] INFO LOOCV – 
+=======================================================
+[2026-05-05 01:42:51] INFO LOOCV – Fold  val=1  |  train=[2, 3, 4, 5]
+[2026-05-05 01:42:51] INFO LOOCV – =======================================================
+[2026-05-05 01:42:55] INFO LOOCV –   Model: unet3d | params: 22.58M
+[2026-05-05 01:48:55] INFO LOOCV –   Epoch   1/100 | Train 1.5211 | Val 1.3225 | Dice 0.0543 | 360.0s
+[2026-05-05 01:57:23] INFO LOOCV –   Epoch   2/100 | Train 1.3615 | Val 1.1333 | Dice 0.1261 | 508.2s
+[2026-05-05 02:04:22] INFO LOOCV –   Epoch   3/100 | Train 1.2379 | Val 1.0858 | Dice 0.1876 | 418.4s
+[2026-05-05 02:10:54] INFO LOOCV –   Epoch   4/100 | Train 1.1636 | Val 1.2021 | Dice 0.1262 | 391.9s
+[2026-05-05 02:17:29] INFO LOOCV –   Epoch   5/100 | Train 1.1022 | Val 1.0729 | Dice 0.2495 | 394.8s
+[2026-05-05 02:23:44] INFO LOOCV –   Epoch   6/100 | Train 1.0407 | Val 0.9918 | Dice 0.2711 | 374.5s
+[2026-05-05 02:28:51] INFO LOOCV –   Epoch   7/100 | Train 1.0115 | Val 0.8255 | Dice 0.3742 | 307.3s
+[2026-05-05 12:05:41] INFO LOOCV – Device: cuda
+[2026-05-05 12:05:41] INFO LOOCV – Model : unet3d
+[2026-05-05 12:05:41] INFO LOOCV – Loss  : combined
+[2026-05-05 12:05:41] INFO LOOCV – 
+=======================================================
+[2026-05-05 12:05:41] INFO LOOCV – Fold  val=1  |  train=[2, 3, 4, 5]
+[2026-05-05 12:05:41] INFO LOOCV – =======================================================
+[2026-05-05 12:05:46] INFO LOOCV –   Model: unet3d | params: 22.58M
+[2026-05-05 12:14:04] INFO LOOCV –   Epoch   1/100 | Train 1.5211 | Val 1.3225 | Dice 0.0543 | 498.6s
+[2026-05-05 12:23:05] INFO LOOCV –   Epoch   2/100 | Train 1.3615 | Val 1.1333 | Dice 0.1261 | 539.8s
+[2026-05-05 12:38:35] INFO LOOCV –   Epoch   3/100 | Train 1.2379 | Val 1.0858 | Dice 0.1876 | 929.8s
+[2026-05-05 12:47:03] INFO LOOCV –   Epoch   4/100 | Train 1.1636 | Val 1.2021 | Dice 0.1262 | 507.5s
+[2026-05-05 12:55:50] INFO LOOCV –   Epoch   5/100 | Train 1.1022 | Val 1.0729 | Dice 0.2495 | 527.2s
+[2026-05-05 13:04:11] INFO LOOCV –   Epoch   6/100 | Train 1.0407 | Val 0.9918 | Dice 0.2711 | 499.9s
+[2026-05-05 13:11:02] INFO LOOCV –   Epoch   7/100 | Train 1.0115 | Val 0.8255 | Dice 0.3742 | 410.9s
+[2026-05-05 13:20:57] INFO LOOCV –   Epoch   8/100 | Train 1.0210 | Val 0.7985 | Dice 0.4293 | 594.5s
+[2026-05-05 13:29:09] INFO LOOCV –   Epoch   9/100 | Train 0.9701 | Val 0.8041 | Dice 0.3548 | 491.7s
+[2026-05-05 15:57:27] INFO LOOCV –   Epoch  10/100 | Train 0.9545 | Val 0.7787 | Dice 0.5925 | 8897.6s
+[2026-05-05 16:05:58] INFO LOOCV –   Epoch  11/100 | Train 0.9437 | Val 0.8567 | Dice 0.4191 | 510.7s
+[2026-05-05 16:12:43] INFO LOOCV –   Epoch  12/100 | Train 0.9095 | Val 0.8090 | Dice 0.4204 | 405.0s
+[2026-05-05 16:21:13] INFO LOOCV –   Epoch  13/100 | Train 0.9168 | Val 0.7388 | Dice 0.5694 | 509.6s
+[2026-05-05 16:30:01] INFO LOOCV –   Epoch  14/100 | Train 0.8443 | Val 0.9268 | Dice 0.4032 | 528.6s
+[2026-05-05 16:40:41] INFO LOOCV –   Epoch  15/100 | Train 0.8381 | Val 0.7849 | Dice 0.3757 | 639.2s
+[2026-05-05 16:49:08] INFO LOOCV –   Epoch  16/100 | Train 0.8540 | Val 0.7783 | Dice 0.5604 | 507.3s
+[2026-05-05 16:56:51] INFO LOOCV –   Epoch  17/100 | Train 0.7810 | Val 0.7939 | Dice 0.4156 | 462.7s
+[2026-05-05 17:06:12] INFO LOOCV –   Epoch  18/100 | Train 0.8130 | Val 0.7881 | Dice 0.4543 | 561.8s
+[2026-05-05 17:21:18] INFO LOOCV –   Epoch  19/100 | Train 0.7948 | Val 0.8055 | Dice 0.5629 | 905.4s
+[2026-05-05 17:28:58] INFO LOOCV –   Epoch  20/100 | Train 0.7800 | Val 0.7988 | Dice 0.5071 | 460.3s
+[2026-05-05 17:45:11] INFO LOOCV –   Epoch  21/100 | Train 0.7554 | Val 0.6313 | Dice 0.6007 | 973.4s
+[2026-05-05 17:54:21] INFO LOOCV –   Epoch  22/100 | Train 0.7924 | Val 0.6113 | Dice 0.7217 | 548.5s
+[2026-05-05 18:02:31] INFO LOOCV –   Epoch  23/100 | Train 0.6959 | Val 0.6879 | Dice 0.6853 | 490.2s
+[2026-05-05 18:10:23] INFO LOOCV –   Epoch  24/100 | Train 0.7317 | Val 0.6777 | Dice 0.5841 | 471.7s
+[2026-05-05 18:18:50] INFO LOOCV –   Epoch  25/100 | Train 0.7450 | Val 0.8658 | Dice 0.4187 | 506.7s
+[2026-05-05 18:27:26] INFO LOOCV –   Epoch  26/100 | Train 0.7387 | Val 0.6258 | Dice 0.7718 | 515.9s
+[2026-05-05 18:35:56] INFO LOOCV –   Epoch  27/100 | Train 0.7055 | Val 0.6412 | Dice 0.6686 | 509.9s
+[2026-05-05 18:46:19] INFO LOOCV –   Epoch  28/100 | Train 0.7100 | Val 0.6374 | Dice 0.5778 | 623.0s
+[2026-05-05 18:52:59] INFO LOOCV –   Epoch  29/100 | Train 0.7297 | Val 0.7260 | Dice 0.3797 | 400.2s
+[2026-05-05 18:59:26] INFO LOOCV –   Epoch  30/100 | Train 0.6850 | Val 0.6314 | Dice 0.7487 | 386.5s
+[2026-05-05 19:05:41] INFO LOOCV –   Epoch  31/100 | Train 0.6817 | Val 0.6184 | Dice 0.4942 | 375.0s
+[2026-05-05 19:11:11] INFO LOOCV –   Epoch  32/100 | Train 0.6680 | Val 0.5914 | Dice 0.7659 | 330.3s
+[2026-05-05 20:31:48] INFO LOOCV –   Epoch  33/100 | Train 0.6989 | Val 0.7153 | Dice 0.4839 | 4837.2s
+[2026-05-05 20:39:10] INFO LOOCV –   Epoch  34/100 | Train 0.6382 | Val 0.6769 | Dice 0.4728 | 441.5s
+[2026-05-05 20:48:29] INFO LOOCV –   Epoch  35/100 | Train 0.6705 | Val 0.6323 | Dice 0.5379 | 559.6s
+[2026-05-05 20:56:40] INFO LOOCV –   Epoch  36/100 | Train 0.6635 | Val 0.6914 | Dice 0.6150 | 490.6s
+[2026-05-05 21:04:30] INFO LOOCV –   Epoch  37/100 | Train 0.6500 | Val 0.6356 | Dice 0.5953 | 469.9s
+[2026-05-05 21:11:51] INFO LOOCV –   Epoch  38/100 | Train 0.6339 | Val 0.5546 | Dice 0.6677 | 441.1s
+[2026-05-05 22:20:36] INFO LOOCV –   Epoch  39/100 | Train 0.5895 | Val 0.5686 | Dice 0.6210 | 4124.5s
+[2026-05-05 22:43:23] INFO LOOCV –   Epoch  40/100 | Train 0.6289 | Val 0.6197 | Dice 0.5817 | 1367.5s
+[2026-05-05 22:51:30] INFO LOOCV –   Epoch  41/100 | Train 0.5796 | Val 0.6745 | Dice 0.7704 | 487.3s
+[2026-05-05 23:00:50] INFO LOOCV –   Epoch  42/100 | Train 0.6250 | Val 0.5925 | Dice 0.6838 | 559.7s
+[2026-05-06 10:10:18] INFO LOOCV –   Epoch  43/100 | Train 0.6281 | Val 0.5296 | Dice 0.6470 | 40168.3s
+[2026-05-06 10:19:07] INFO LOOCV –   Epoch  44/100 | Train 0.5832 | Val 0.5391 | Dice 0.6868 | 528.3s
+[2026-05-06 10:27:40] INFO LOOCV –   Epoch  45/100 | Train 0.6109 | Val 0.5716 | Dice 0.7580 | 513.1s
+[2026-05-06 10:36:18] INFO LOOCV –   Epoch  46/100 | Train 0.5836 | Val 0.6146 | Dice 0.6481 | 518.7s
+[2026-05-06 10:44:14] INFO LOOCV –   Epoch  47/100 | Train 0.5862 | Val 0.6537 | Dice 0.5654 | 475.1s
+[2026-05-06 10:52:46] INFO LOOCV –   Epoch  48/100 | Train 0.5848 | Val 0.6102 | Dice 0.6759 | 512.3s
+[2026-05-06 11:00:48] INFO LOOCV –   Epoch  49/100 | Train 0.6200 | Val 0.5216 | Dice 0.6152 | 482.3s
+[2026-05-06 11:07:35] INFO LOOCV –   Epoch  50/100 | Train 0.5806 | Val 0.6631 | Dice 0.4953 | 406.5s
+[2026-05-06 11:14:21] INFO LOOCV –   Epoch  51/100 | Train 0.5743 | Val 0.5562 | Dice 0.7190 | 406.3s
+[2026-05-06 11:20:47] INFO LOOCV –   Epoch  52/100 | Train 0.5660 | Val 0.6281 | Dice 0.5644 | 386.2s
+[2026-05-06 11:29:34] INFO LOOCV –   Epoch  53/100 | Train 0.5441 | Val 0.5415 | Dice 0.8416 | 526.9s
+[2026-05-06 11:39:45] INFO LOOCV –   Epoch  54/100 | Train 0.5533 | Val 0.5789 | Dice 0.5962 | 610.0s
+[2026-05-06 11:47:56] INFO LOOCV –   Epoch  55/100 | Train 0.5320 | Val 0.5671 | Dice 0.6530 | 491.4s
+[2026-05-06 11:55:34] INFO LOOCV –   Epoch  56/100 | Train 0.5569 | Val 0.5774 | Dice 0.6923 | 458.4s
+[2026-05-06 11:59:10] INFO LOOCV – Device: cuda
+[2026-05-06 11:59:10] INFO LOOCV – Model : unet3d
+[2026-05-06 11:59:10] INFO LOOCV – Loss  : combined
+[2026-05-06 11:59:10] INFO LOOCV – 
+=======================================================
+[2026-05-06 11:59:10] INFO LOOCV – Fold  val=1  |  train=[2, 3, 4, 5]
+[2026-05-06 11:59:10] INFO LOOCV – =======================================================
+[2026-05-06 11:59:15] INFO LOOCV –   Model: unet3d | params: 22.58M
+[2026-05-06 12:03:46] INFO LOOCV –   Epoch   1/50 | Train 1.5746 | Val 1.2540 | Dice 0.0385 | 271.5s
+[2026-05-06 12:07:12] INFO LOOCV –   Epoch   2/50 | Train 1.4759 | Val 1.3871 | Dice 0.0931 | 205.3s
+[2026-05-06 12:12:16] INFO LOOCV –   Epoch   3/50 | Train 1.3983 | Val 1.1699 | Dice 0.1226 | 303.5s
+[2026-05-06 12:16:10] INFO LOOCV –   Epoch   4/50 | Train 1.3229 | Val 1.0713 | Dice 0.1344 | 233.5s
+[2026-05-06 12:20:36] INFO LOOCV –   Epoch   5/50 | Train 1.2258 | Val 1.1638 | Dice 0.1965 | 265.8s
+[2026-05-06 12:24:36] INFO LOOCV –   Epoch   6/50 | Train 1.2459 | Val 1.1225 | Dice 0.1250 | 239.3s
+[2026-05-06 12:29:41] INFO LOOCV –   Epoch   7/50 | Train 1.1662 | Val 1.0606 | Dice 0.2037 | 305.3s
+[2026-05-06 12:34:10] INFO LOOCV –   Epoch   8/50 | Train 1.1548 | Val 1.0838 | Dice 0.1504 | 268.6s
+[2026-05-06 12:38:07] INFO LOOCV –   Epoch   9/50 | Train 1.0990 | Val 0.9621 | Dice 0.2417 | 236.7s
+[2026-05-06 12:41:50] INFO LOOCV –   Epoch  10/50 | Train 1.1087 | Val 1.0877 | Dice 0.2147 | 222.8s
+[2026-05-06 12:46:23] INFO LOOCV –   Epoch  11/50 | Train 1.0679 | Val 0.8675 | Dice 0.3082 | 272.6s
+[2026-05-06 12:50:49] INFO LOOCV –   Epoch  12/50 | Train 0.9998 | Val 0.8782 | Dice 0.4521 | 265.8s
+[2026-05-06 12:54:40] INFO LOOCV –   Epoch  13/50 | Train 1.0892 | Val 0.9696 | Dice 0.2608 | 229.9s
+[2026-05-06 12:57:53] INFO LOOCV –   Epoch  14/50 | Train 0.9839 | Val 0.9537 | Dice 0.3652 | 193.6s
+[2026-05-06 13:01:42] INFO LOOCV –   Epoch  15/50 | Train 1.0749 | Val 0.8760 | Dice 0.5325 | 228.1s
+[2026-05-06 13:05:53] INFO LOOCV –   Epoch  16/50 | Train 0.9845 | Val 0.7914 | Dice 0.2788 | 250.8s
+[2026-05-06 13:09:05] INFO LOOCV –   Epoch  17/50 | Train 1.0149 | Val 0.9188 | Dice 0.2146 | 192.1s
+[2026-05-06 13:13:21] INFO LOOCV –   Epoch  18/50 | Train 0.9092 | Val 0.8345 | Dice 0.5596 | 255.8s
+[2026-05-06 13:17:34] INFO LOOCV –   Epoch  19/50 | Train 0.9257 | Val 0.8838 | Dice 0.3713 | 252.2s
+[2026-05-06 13:21:22] INFO LOOCV –   Epoch  20/50 | Train 0.9509 | Val 0.8696 | Dice 0.4153 | 228.6s
+[2026-05-06 16:10:22] INFO LOOCV –   Epoch  21/50 | Train 1.0569 | Val 0.7963 | Dice 0.4367 | 10139.8s
+[2026-05-06 16:15:03] INFO LOOCV –   Epoch  22/50 | Train 0.9622 | Val 0.7892 | Dice 0.5430 | 280.9s
+[2026-05-06 16:18:18] INFO LOOCV –   Epoch  23/50 | Train 0.9676 | Val 0.9107 | Dice 0.6092 | 194.8s
+[2026-05-06 16:39:38] INFO LOOCV –   Epoch  24/50 | Train 0.9223 | Val 0.9010 | Dice 0.4415 | 1279.1s
+[2026-05-06 16:45:55] INFO LOOCV –   Epoch  25/50 | Train 1.0117 | Val 1.2353 | Dice 0.1481 | 377.6s
+[2026-05-06 17:09:47] INFO LOOCV –   Epoch  26/50 | Train 0.9180 | Val 0.7831 | Dice 0.6195 | 1431.6s
+[2026-05-07 11:08:21] INFO LOOCV –   Epoch  27/50 | Train 0.8798 | Val 0.7170 | Dice 0.5518 | 64714.1s
+[2026-05-07 11:12:47] INFO LOOCV –   Epoch  28/50 | Train 0.9096 | Val 0.7720 | Dice 0.3710 | 265.5s
+[2026-05-07 19:41:04] INFO LOOCV –   Epoch  29/50 | Train 0.8844 | Val 0.8086 | Dice 0.2664 | 30497.0s
+[2026-05-07 19:45:15] INFO LOOCV –   Epoch  30/50 | Train 0.8931 | Val 0.8175 | Dice 0.4667 | 251.3s
+[2026-05-07 19:49:36] INFO LOOCV –   Epoch  31/50 | Train 0.8706 | Val 0.7353 | Dice 0.4523 | 260.2s
+[2026-05-07 19:53:59] INFO LOOCV –   Epoch  32/50 | Train 0.9501 | Val 0.7772 | Dice 0.5896 | 263.0s
+[2026-05-07 19:58:02] INFO LOOCV –   Epoch  33/50 | Train 0.8562 | Val 1.0128 | Dice 0.2176 | 243.5s
+[2026-05-07 20:01:32] INFO LOOCV –   Epoch  34/50 | Train 0.8374 | Val 0.9008 | Dice 0.2371 | 210.3s
+[2026-05-07 20:05:47] INFO LOOCV –   Epoch  35/50 | Train 0.8584 | Val 0.8659 | Dice 0.4343 | 255.2s
+[2026-05-07 20:10:50] INFO LOOCV –   Epoch  36/50 | Train 0.8613 | Val 0.9032 | Dice 0.2399 | 302.2s
+[2026-05-07 20:15:12] INFO LOOCV –   Epoch  37/50 | Train 0.8924 | Val 0.7714 | Dice 0.5947 | 262.8s
+[2026-05-07 20:18:48] INFO LOOCV –   Epoch  38/50 | Train 0.8302 | Val 0.7263 | Dice 0.5992 | 216.0s
+[2026-05-07 20:23:00] INFO LOOCV –   Epoch  39/50 | Train 0.8585 | Val 0.7018 | Dice 0.3449 | 251.2s
+[2026-05-07 20:26:46] INFO LOOCV –   Epoch  40/50 | Train 0.8298 | Val 0.8852 | Dice 0.2740 | 226.7s
+[2026-05-07 20:30:14] INFO LOOCV –   Epoch  41/50 | Train 0.8012 | Val 0.8213 | Dice 0.5998 | 208.2s
+[2026-05-07 20:35:00] INFO LOOCV –   Epoch  42/50 | Train 0.8177 | Val 0.7342 | Dice 0.5633 | 285.5s
+[2026-05-07 20:39:26] INFO LOOCV –   Epoch  43/50 | Train 0.8634 | Val 0.7706 | Dice 0.6507 | 266.4s
+[2026-05-07 20:43:34] INFO LOOCV –   Epoch  44/50 | Train 0.8470 | Val 0.8028 | Dice 0.3456 | 246.9s
+[2026-05-07 20:47:48] INFO LOOCV –   Epoch  45/50 | Train 0.7904 | Val 0.7071 | Dice 0.7978 | 254.4s
+[2026-05-07 20:51:42] INFO LOOCV –   Epoch  46/50 | Train 0.7720 | Val 0.7652 | Dice 0.6879 | 233.3s
+[2026-05-07 20:56:13] INFO LOOCV –   Epoch  47/50 | Train 0.8313 | Val 0.8206 | Dice 0.4426 | 270.6s
+[2026-05-07 21:00:37] INFO LOOCV –   Epoch  48/50 | Train 0.8311 | Val 0.8002 | Dice 0.7476 | 264.1s
+[2026-05-07 21:04:31] INFO LOOCV –   Epoch  49/50 | Train 0.9009 | Val 0.6973 | Dice 0.3999 | 233.7s
+[2026-05-07 21:07:47] INFO LOOCV –   Epoch  50/50 | Train 0.8106 | Val 0.7437 | Dice 0.4845 | 196.5s
+[2026-05-07 21:07:49] INFO LOOCV – 
+=======================================================
+[2026-05-07 21:07:49] INFO LOOCV – Fold  val=2  |  train=[1, 3, 4, 5]
+[2026-05-07 21:07:49] INFO LOOCV – =======================================================
+[2026-05-07 21:07:52] INFO LOOCV –   Model: unet3d | params: 22.58M
+[2026-05-07 21:12:14] INFO LOOCV –   Epoch   1/50 | Train 1.4848 | Val 1.1498 | Dice 0.0218 | 261.9s
+[2026-05-07 21:17:05] INFO LOOCV –   Epoch   2/50 | Train 1.3520 | Val 1.2199 | Dice 0.1097 | 291.4s
+[2026-05-07 21:21:31] INFO LOOCV –   Epoch   3/50 | Train 1.2656 | Val 1.0970 | Dice 0.1762 | 264.8s
+[2026-05-07 21:24:24] INFO LOOCV –   Epoch   4/50 | Train 1.2286 | Val 1.1566 | Dice 0.1166 | 173.1s
+[2026-05-07 21:28:56] INFO LOOCV –   Epoch   5/50 | Train 1.1383 | Val 0.9880 | Dice 0.1548 | 271.5s
+[2026-05-07 21:33:38] INFO LOOCV –   Epoch   6/50 | Train 1.1744 | Val 1.0543 | Dice 0.1486 | 282.2s
+[2026-05-07 21:36:44] INFO LOOCV –   Epoch   7/50 | Train 1.1284 | Val 1.0349 | Dice 0.2066 | 185.8s
+[2026-05-07 21:40:46] INFO LOOCV –   Epoch   8/50 | Train 1.0578 | Val 1.0458 | Dice 0.1567 | 241.9s
+[2026-05-07 21:43:15] INFO LOOCV –   Epoch   9/50 | Train 1.0570 | Val 1.0963 | Dice 0.2789 | 148.6s
+[2026-05-07 21:46:08] INFO LOOCV –   Epoch  10/50 | Train 1.0010 | Val 0.9660 | Dice 0.3520 | 173.3s
+[2026-05-07 21:56:49] INFO LOOCV –   Epoch  11/50 | Train 1.0428 | Val 0.9581 | Dice 0.4434 | 640.8s
+[2026-05-07 22:05:35] INFO LOOCV –   Epoch  12/50 | Train 0.9809 | Val 1.0092 | Dice 0.3695 | 525.6s
+[2026-05-07 22:43:29] INFO LOOCV –   Epoch  13/50 | Train 0.9974 | Val 0.8854 | Dice 0.4743 | 2273.4s
+[2026-05-07 22:46:31] INFO LOOCV –   Epoch  14/50 | Train 0.9530 | Val 0.9060 | Dice 0.5161 | 182.0s
+[2026-05-07 22:52:06] INFO LOOCV –   Epoch  15/50 | Train 0.9778 | Val 0.7899 | Dice 0.5105 | 334.4s
+[2026-05-07 22:59:51] INFO LOOCV –   Epoch  16/50 | Train 0.9435 | Val 0.9133 | Dice 0.4113 | 464.6s
+[2026-05-07 23:03:32] INFO LOOCV –   Epoch  17/50 | Train 0.9383 | Val 0.8936 | Dice 0.4624 | 220.6s
+[2026-05-07 23:06:37] INFO LOOCV –   Epoch  18/50 | Train 0.9873 | Val 0.9705 | Dice 0.4138 | 185.8s
+[2026-05-07 23:09:55] INFO LOOCV –   Epoch  19/50 | Train 0.9293 | Val 0.7841 | Dice 0.6915 | 198.0s
+[2026-05-07 23:13:15] INFO LOOCV –   Epoch  20/50 | Train 0.9095 | Val 1.1329 | Dice 0.2436 | 198.7s
+[2026-05-07 23:16:27] INFO LOOCV –   Epoch  21/50 | Train 0.8569 | Val 0.8177 | Dice 0.4782 | 192.1s
+[2026-05-07 23:21:09] INFO LOOCV –   Epoch  22/50 | Train 0.9216 | Val 0.7548 | Dice 0.5282 | 282.0s
+[2026-05-07 23:25:59] INFO LOOCV –   Epoch  23/50 | Train 0.8660 | Val 0.7860 | Dice 0.5709 | 290.3s
+[2026-05-07 23:29:03] INFO LOOCV –   Epoch  24/50 | Train 0.8448 | Val 0.9562 | Dice 0.4603 | 184.5s
+[2026-05-07 23:32:05] INFO LOOCV –   Epoch  25/50 | Train 0.8616 | Val 0.8252 | Dice 0.7126 | 181.1s
+[2026-05-07 23:34:55] INFO LOOCV –   Epoch  26/50 | Train 0.8290 | Val 0.7984 | Dice 0.6165 | 170.3s
+[2026-05-07 23:38:12] INFO LOOCV –   Epoch  27/50 | Train 0.8211 | Val 0.9168 | Dice 0.5654 | 196.6s
+[2026-05-07 23:41:12] INFO LOOCV –   Epoch  28/50 | Train 0.8648 | Val 0.7937 | Dice 0.5605 | 180.0s
+[2026-05-07 23:44:06] INFO LOOCV –   Epoch  29/50 | Train 0.8330 | Val 0.7422 | Dice 0.5368 | 174.3s
+[2026-05-07 23:46:53] INFO LOOCV –   Epoch  30/50 | Train 0.8545 | Val 0.7804 | Dice 0.5151 | 167.0s
+[2026-05-07 23:50:03] INFO LOOCV –   Epoch  31/50 | Train 0.7665 | Val 0.8329 | Dice 0.5296 | 189.5s
+[2026-05-07 23:52:40] INFO LOOCV –   Epoch  32/50 | Train 0.8807 | Val 0.6925 | Dice 0.8834 | 157.6s
+[2026-05-07 23:55:50] INFO LOOCV –   Epoch  33/50 | Train 0.7957 | Val 0.7423 | Dice 0.8765 | 189.2s
+[2026-05-07 23:58:42] INFO LOOCV –   Epoch  34/50 | Train 0.8486 | Val 0.7881 | Dice 0.5732 | 172.0s
+[2026-05-08 00:01:52] INFO LOOCV –   Epoch  35/50 | Train 0.7977 | Val 0.8936 | Dice 0.5996 | 190.0s
+[2026-05-08 00:04:51] INFO LOOCV –   Epoch  36/50 | Train 0.7988 | Val 0.7567 | Dice 0.4942 | 179.2s
+[2026-05-08 00:08:08] INFO LOOCV –   Epoch  37/50 | Train 0.8034 | Val 0.8432 | Dice 0.5430 | 196.7s
+[2026-05-08 00:12:04] INFO LOOCV –   Epoch  38/50 | Train 0.8093 | Val 0.8312 | Dice 0.4593 | 236.5s
+[2026-05-08 00:15:11] INFO LOOCV –   Epoch  39/50 | Train 0.8307 | Val 0.9043 | Dice 0.4426 | 186.3s
+[2026-05-08 00:17:57] INFO LOOCV –   Epoch  40/50 | Train 0.7833 | Val 0.8453 | Dice 0.7552 | 166.1s
+[2026-05-08 00:24:56] INFO LOOCV –   Epoch  41/50 | Train 0.8002 | Val 0.7671 | Dice 0.7261 | 419.7s
+[2026-05-08 00:28:53] INFO LOOCV –   Epoch  42/50 | Train 0.8112 | Val 0.7642 | Dice 0.6264 | 236.9s
+[2026-05-08 00:32:43] INFO LOOCV –   Epoch  43/50 | Train 0.8067 | Val 0.8171 | Dice 0.6463 | 229.6s
+[2026-05-08 00:36:19] INFO LOOCV –   Epoch  44/50 | Train 0.7974 | Val 0.6946 | Dice 0.7534 | 215.7s
+[2026-05-08 00:41:31] INFO LOOCV –   Epoch  45/50 | Train 0.8155 | Val 0.6747 | Dice 0.7678 | 312.1s
+[2026-05-08 00:45:17] INFO LOOCV –   Epoch  46/50 | Train 0.8197 | Val 0.9560 | Dice 0.4877 | 226.7s
+[2026-05-08 00:48:41] INFO LOOCV –   Epoch  47/50 | Train 0.7831 | Val 0.7840 | Dice 0.6419 | 203.1s
+[2026-05-08 00:51:16] INFO LOOCV –   Epoch  48/50 | Train 0.8095 | Val 0.7112 | Dice 0.6345 | 155.0s
+[2026-05-08 00:54:19] INFO LOOCV –   Epoch  49/50 | Train 0.8127 | Val 0.8689 | Dice 0.7136 | 183.5s
+[2026-05-08 08:31:36] INFO LOOCV –   Epoch  50/50 | Train 0.8456 | Val 0.9487 | Dice 0.3819 | 27437.3s
+[2026-05-08 08:31:38] INFO LOOCV – 
+=======================================================
+[2026-05-08 08:31:38] INFO LOOCV – Fold  val=3  |  train=[1, 2, 4, 5]
+[2026-05-08 08:31:38] INFO LOOCV – =======================================================
+[2026-05-08 08:31:40] INFO LOOCV –   Model: unet3d | params: 22.58M
+[2026-05-08 08:37:11] INFO LOOCV –   Epoch   1/50 | Train 1.7826 | Val 1.4479 | Dice 0.0569 | 330.5s
+[2026-05-08 08:40:58] INFO LOOCV –   Epoch   2/50 | Train 1.6224 | Val 1.2332 | Dice 0.0910 | 226.4s
+[2026-05-08 08:49:19] INFO LOOCV –   Epoch   3/50 | Train 1.4755 | Val 1.3814 | Dice 0.0465 | 501.2s
+[2026-05-08 09:01:28] INFO LOOCV –   Epoch   4/50 | Train 1.3315 | Val 1.3705 | Dice 0.0740 | 729.0s
+[2026-05-08 09:04:40] INFO LOOCV –   Epoch   5/50 | Train 1.3490 | Val 1.4754 | Dice 0.0845 | 191.7s
+[2026-05-08 09:07:16] INFO LOOCV –   Epoch   6/50 | Train 1.3147 | Val 1.4516 | Dice 0.0371 | 155.7s
+[2026-05-08 09:10:59] INFO LOOCV –   Epoch   7/50 | Train 1.1971 | Val 1.0590 | Dice 0.0759 | 223.6s
+[2026-05-08 09:33:23] INFO LOOCV –   Epoch   8/50 | Train 1.1785 | Val 0.9907 | Dice 0.1099 | 1343.3s
+[2026-05-08 09:59:52] INFO LOOCV –   Epoch   9/50 | Train 1.1201 | Val 0.9481 | Dice 0.1504 | 1588.7s
+[2026-05-08 10:06:26] INFO LOOCV –   Epoch  10/50 | Train 1.0986 | Val 0.9137 | Dice 0.2852 | 393.5s
+[2026-05-08 10:09:35] INFO LOOCV –   Epoch  11/50 | Train 1.1179 | Val 0.8407 | Dice 0.0992 | 188.9s
+[2026-05-08 10:12:49] INFO LOOCV –   Epoch  12/50 | Train 1.0417 | Val 1.0200 | Dice 0.0712 | 193.9s
+[2026-05-08 10:15:44] INFO LOOCV –   Epoch  13/50 | Train 1.0175 | Val 0.8819 | Dice 0.2078 | 175.4s
+[2026-05-08 10:20:01] INFO LOOCV –   Epoch  14/50 | Train 1.0271 | Val 1.0302 | Dice 0.1503 | 256.5s
+[2026-05-08 10:23:37] INFO LOOCV –   Epoch  15/50 | Train 0.9782 | Val 0.8170 | Dice 0.2796 | 216.2s
+[2026-05-08 10:27:21] INFO LOOCV –   Epoch  16/50 | Train 1.0002 | Val 0.9130 | Dice 0.2655 | 223.7s
+[2026-05-08 10:31:53] INFO LOOCV –   Epoch  17/50 | Train 0.9757 | Val 1.0496 | Dice 0.2776 | 272.6s
+[2026-05-08 10:36:55] INFO LOOCV –   Epoch  18/50 | Train 0.9948 | Val 0.9461 | Dice 0.3972 | 302.2s
+[2026-05-08 10:41:10] INFO LOOCV –   Epoch  19/50 | Train 0.9939 | Val 0.8298 | Dice 0.2421 | 253.6s
+[2026-05-08 10:44:31] INFO LOOCV –   Epoch  20/50 | Train 0.9221 | Val 0.8864 | Dice 0.2599 | 201.6s
+[2026-05-08 10:49:35] INFO LOOCV –   Epoch  21/50 | Train 0.9435 | Val 0.8944 | Dice 0.2385 | 304.2s
+[2026-05-08 10:53:51] INFO LOOCV –   Epoch  22/50 | Train 0.9433 | Val 0.7570 | Dice 0.4090 | 255.5s
+[2026-05-08 10:57:38] INFO LOOCV –   Epoch  23/50 | Train 0.9312 | Val 0.8009 | Dice 0.3966 | 226.8s
+[2026-05-08 11:02:20] INFO LOOCV –   Epoch  24/50 | Train 0.9209 | Val 0.9255 | Dice 0.3515 | 281.7s
+[2026-05-08 11:05:46] INFO LOOCV –   Epoch  25/50 | Train 0.9159 | Val 0.9705 | Dice 0.2605 | 206.2s
+[2026-05-08 11:10:16] INFO LOOCV –   Epoch  26/50 | Train 0.9031 | Val 0.8176 | Dice 0.2648 | 270.3s
+[2026-05-08 11:14:33] INFO LOOCV –   Epoch  27/50 | Train 0.8895 | Val 0.7442 | Dice 0.5094 | 256.4s
+[2026-05-08 11:19:01] INFO LOOCV –   Epoch  28/50 | Train 0.9092 | Val 1.2079 | Dice 0.1112 | 268.0s
+[2026-05-08 11:22:36] INFO LOOCV –   Epoch  29/50 | Train 0.8916 | Val 0.8884 | Dice 0.3070 | 214.9s
+[2026-05-08 11:26:12] INFO LOOCV –   Epoch  30/50 | Train 0.8580 | Val 0.8582 | Dice 0.5777 | 215.9s
+[2026-05-08 11:48:19] INFO LOOCV –   Epoch  31/50 | Train 0.9043 | Val 0.7522 | Dice 0.2691 | 1326.3s
+[2026-05-08 11:52:04] INFO LOOCV –   Epoch  32/50 | Train 0.8422 | Val 0.8238 | Dice 0.3622 | 225.5s
+[2026-05-08 11:56:52] INFO LOOCV –   Epoch  33/50 | Train 0.8826 | Val 0.8615 | Dice 0.1897 | 288.0s
+[2026-05-08 12:00:40] INFO LOOCV –   Epoch  34/50 | Train 0.8461 | Val 0.8961 | Dice 0.4193 | 228.1s
+[2026-05-08 12:04:48] INFO LOOCV –   Epoch  35/50 | Train 0.9132 | Val 0.8876 | Dice 0.4664 | 247.7s
+[2026-05-08 12:08:28] INFO LOOCV –   Epoch  36/50 | Train 0.8596 | Val 0.7468 | Dice 0.4836 | 219.4s
+[2026-05-08 12:12:23] INFO LOOCV –   Epoch  37/50 | Train 0.8530 | Val 0.9361 | Dice 0.5141 | 235.1s
+[2026-05-08 12:15:25] INFO LOOCV –   Epoch  38/50 | Train 0.8559 | Val 0.8491 | Dice 0.4821 | 182.8s
+[2026-05-08 12:20:00] INFO LOOCV –   Epoch  39/50 | Train 0.8133 | Val 0.8169 | Dice 0.2712 | 274.5s
+[2026-05-08 12:23:36] INFO LOOCV –   Epoch  40/50 | Train 0.7937 | Val 0.7186 | Dice 0.3569 | 216.3s
+[2026-05-08 12:28:03] INFO LOOCV –   Epoch  41/50 | Train 0.8829 | Val 0.7125 | Dice 0.6032 | 266.6s
+[2026-05-08 12:32:20] INFO LOOCV –   Epoch  42/50 | Train 0.8681 | Val 0.8057 | Dice 0.4717 | 257.0s
+[2026-05-08 12:38:01] INFO LOOCV –   Epoch  43/50 | Train 0.8411 | Val 0.7193 | Dice 0.5213 | 340.5s
+[2026-05-08 12:42:01] INFO LOOCV –   Epoch  44/50 | Train 0.8330 | Val 0.7387 | Dice 0.2905 | 240.4s
+[2026-05-08 12:45:50] INFO LOOCV –   Epoch  45/50 | Train 0.8337 | Val 0.7114 | Dice 0.5448 | 228.2s
+[2026-05-08 12:49:36] INFO LOOCV –   Epoch  46/50 | Train 0.8139 | Val 0.7975 | Dice 0.4143 | 226.8s
+[2026-05-08 12:55:12] INFO LOOCV –   Epoch  47/50 | Train 0.8540 | Val 0.7439 | Dice 0.2476 | 335.4s
+[2026-05-08 13:00:53] INFO LOOCV –   Epoch  48/50 | Train 0.8593 | Val 0.7044 | Dice 0.5312 | 340.9s
+[2026-05-08 13:05:18] INFO LOOCV –   Epoch  49/50 | Train 0.8340 | Val 0.8458 | Dice 0.2539 | 265.2s
+[2026-05-08 13:09:44] INFO LOOCV –   Epoch  50/50 | Train 0.8322 | Val 0.8205 | Dice 0.0407 | 265.6s
+[2026-05-08 13:09:46] INFO LOOCV – 
+=======================================================
+[2026-05-08 13:09:46] INFO LOOCV – Fold  val=4  |  train=[1, 2, 3, 5]
+[2026-05-08 13:09:46] INFO LOOCV – =======================================================
+[2026-05-08 13:09:49] INFO LOOCV –   Model: unet3d | params: 22.58M
+[2026-05-08 13:13:43] INFO LOOCV –   Epoch   1/50 | Train 1.6311 | Val 1.2970 | Dice 0.0706 | 234.3s
+[2026-05-08 13:18:27] INFO LOOCV –   Epoch   2/50 | Train 1.4257 | Val 1.4380 | Dice 0.0580 | 283.4s
+[2026-05-08 13:22:55] INFO LOOCV –   Epoch   3/50 | Train 1.2641 | Val 1.1703 | Dice 0.0639 | 267.5s
+[2026-05-08 13:26:56] INFO LOOCV –   Epoch   4/50 | Train 1.2029 | Val 1.0154 | Dice 0.0959 | 241.0s
+[2026-05-08 13:31:07] INFO LOOCV –   Epoch   5/50 | Train 1.2107 | Val 1.2972 | Dice 0.0763 | 250.2s
+[2026-05-08 13:35:20] INFO LOOCV –   Epoch   6/50 | Train 1.0604 | Val 0.9737 | Dice 0.1750 | 253.7s
+[2026-05-08 13:40:03] INFO LOOCV –   Epoch   7/50 | Train 1.2472 | Val 0.9278 | Dice 0.2063 | 282.0s
+[2026-05-08 13:43:56] INFO LOOCV –   Epoch   8/50 | Train 1.0946 | Val 0.8145 | Dice 0.2588 | 232.9s
+[2026-05-08 13:47:30] INFO LOOCV –   Epoch   9/50 | Train 1.0159 | Val 0.9752 | Dice 0.1827 | 213.0s
+[2026-05-08 13:51:39] INFO LOOCV –   Epoch  10/50 | Train 1.0713 | Val 0.9264 | Dice 0.3392 | 249.5s
+[2026-05-08 14:16:09] INFO LOOCV –   Epoch  11/50 | Train 1.2144 | Val 1.3019 | Dice 0.2169 | 1468.7s
+[2026-05-08 14:20:12] INFO LOOCV –   Epoch  12/50 | Train 1.0103 | Val 0.8999 | Dice 0.1649 | 243.7s
+[2026-05-08 14:25:05] INFO LOOCV –   Epoch  13/50 | Train 1.0136 | Val 0.8436 | Dice 0.3024 | 292.8s
+[2026-05-08 14:29:25] INFO LOOCV –   Epoch  14/50 | Train 0.9867 | Val 0.8991 | Dice 0.2520 | 260.2s
+[2026-05-08 15:06:17] INFO LOOCV –   Epoch  15/50 | Train 0.9752 | Val 0.9670 | Dice 0.3368 | 2212.0s
+[2026-05-08 15:09:33] INFO LOOCV –   Epoch  16/50 | Train 0.9413 | Val 0.7658 | Dice 0.5398 | 196.3s
+[2026-05-08 15:14:21] INFO LOOCV –   Epoch  17/50 | Train 1.0503 | Val 0.7704 | Dice 0.4662 | 286.7s
+[2026-05-08 15:17:57] INFO LOOCV –   Epoch  18/50 | Train 0.9673 | Val 0.8526 | Dice 0.4621 | 216.6s
+[2026-05-08 15:20:43] INFO LOOCV –   Epoch  19/50 | Train 0.9205 | Val 0.7791 | Dice 0.3852 | 166.0s
+[2026-05-08 15:27:08] INFO LOOCV –   Epoch  20/50 | Train 0.9641 | Val 0.7583 | Dice 0.4749 | 385.0s
+[2026-05-08 15:30:31] INFO LOOCV –   Epoch  21/50 | Train 0.8997 | Val 0.7987 | Dice 0.4967 | 203.1s
+[2026-05-08 15:33:32] INFO LOOCV –   Epoch  22/50 | Train 0.8657 | Val 1.0486 | Dice 0.2932 | 180.0s
+[2026-05-08 15:36:39] INFO LOOCV –   Epoch  23/50 | Train 0.9803 | Val 0.8229 | Dice 0.3778 | 187.6s
+[2026-05-08 15:39:25] INFO LOOCV –   Epoch  24/50 | Train 0.8816 | Val 0.7454 | Dice 0.6912 | 165.8s
+[2026-05-08 15:43:06] INFO LOOCV –   Epoch  25/50 | Train 0.9140 | Val 0.7979 | Dice 0.6265 | 221.0s
+[2026-05-08 15:46:04] INFO LOOCV –   Epoch  26/50 | Train 0.8323 | Val 0.8338 | Dice 0.4923 | 177.8s
+[2026-05-08 15:50:12] INFO LOOCV –   Epoch  27/50 | Train 0.8707 | Val 0.6953 | Dice 0.6701 | 247.9s
+[2026-05-08 15:54:24] INFO LOOCV –   Epoch  28/50 | Train 0.8795 | Val 0.6863 | Dice 0.5433 | 251.6s
+[2026-05-08 15:57:30] INFO LOOCV –   Epoch  29/50 | Train 0.8716 | Val 0.8106 | Dice 0.5183 | 186.5s
+[2026-05-08 16:01:20] INFO LOOCV –   Epoch  30/50 | Train 0.8725 | Val 0.8201 | Dice 0.5115 | 229.5s
+[2026-05-08 16:04:59] INFO LOOCV –   Epoch  31/50 | Train 0.8375 | Val 0.7672 | Dice 0.6762 | 219.8s
+[2026-05-08 16:09:06] INFO LOOCV –   Epoch  32/50 | Train 0.8644 | Val 1.2063 | Dice 0.3713 | 246.1s
+[2026-05-08 16:15:18] INFO LOOCV –   Epoch  33/50 | Train 0.9039 | Val 0.7843 | Dice 0.4936 | 372.8s
+[2026-05-08 16:39:26] INFO LOOCV –   Epoch  34/50 | Train 0.8829 | Val 0.8486 | Dice 0.5081 | 1447.3s
+[2026-05-08 16:57:04] INFO LOOCV –   Epoch  35/50 | Train 0.8609 | Val 0.8253 | Dice 0.4789 | 1058.8s
+[2026-05-08 17:03:15] INFO LOOCV –   Epoch  36/50 | Train 0.7879 | Val 0.8264 | Dice 0.3915 | 370.9s
+[2026-05-08 17:06:20] INFO LOOCV –   Epoch  37/50 | Train 0.8864 | Val 0.8540 | Dice 0.4487 | 184.2s
+[2026-05-09 10:31:06] INFO LOOCV –   Epoch  38/50 | Train 0.8453 | Val 0.7974 | Dice 0.5615 | 62686.8s
+[2026-05-09 13:56:06] INFO LOOCV –   Epoch  39/50 | Train 0.8304 | Val 0.8897 | Dice 0.6067 | 12299.9s
+[2026-05-09 14:02:52] INFO LOOCV –   Epoch  40/50 | Train 0.8266 | Val 0.7315 | Dice 0.6131 | 406.0s
+[2026-05-09 14:45:25] INFO LOOCV –   Epoch  41/50 | Train 0.8318 | Val 0.7313 | Dice 0.6597 | 2553.0s
+[2026-05-09 14:58:25] INFO LOOCV –   Epoch  42/50 | Train 0.7482 | Val 0.8688 | Dice 0.4054 | 780.1s
+[2026-05-09 15:25:07] INFO LOOCV –   Epoch  43/50 | Train 0.8627 | Val 0.7062 | Dice 0.8014 | 1601.5s
+[2026-05-09 17:04:53] INFO LOOCV –   Epoch  44/50 | Train 0.8769 | Val 0.9624 | Dice 0.5361 | 5985.6s
+[2026-05-09 17:08:51] INFO LOOCV –   Epoch  45/50 | Train 0.7804 | Val 0.9254 | Dice 0.3474 | 237.6s
+[2026-05-09 17:13:28] INFO LOOCV –   Epoch  46/50 | Train 0.7898 | Val 0.7517 | Dice 0.6577 | 277.9s
+[2026-05-09 17:18:19] INFO LOOCV –   Epoch  47/50 | Train 0.8531 | Val 0.7345 | Dice 0.6271 | 290.0s
+[2026-05-09 17:23:05] INFO LOOCV –   Epoch  48/50 | Train 0.9026 | Val 0.7585 | Dice 0.7275 | 286.5s
+[2026-05-09 17:27:50] INFO LOOCV –   Epoch  49/50 | Train 0.8634 | Val 0.6805 | Dice 0.6534 | 285.5s
+[2026-05-09 17:32:03] INFO LOOCV –   Epoch  50/50 | Train 0.8218 | Val 0.7313 | Dice 0.5860 | 252.9s
+[2026-05-09 17:32:06] INFO LOOCV – 
+=======================================================
+[2026-05-09 17:32:06] INFO LOOCV – Fold  val=5  |  train=[1, 2, 3, 4]
+[2026-05-09 17:32:06] INFO LOOCV – =======================================================
+[2026-05-09 17:32:10] INFO LOOCV –   Model: unet3d | params: 22.58M
+[2026-05-09 17:37:57] INFO LOOCV –   Epoch   1/50 | Train 2.0251 | Val 1.8722 | Dice 0.0204 | 347.0s
+[2026-05-09 17:42:37] INFO LOOCV –   Epoch   2/50 | Train 1.7929 | Val 1.3925 | Dice 0.0436 | 279.6s
+[2026-05-09 17:47:13] INFO LOOCV –   Epoch   3/50 | Train 1.6350 | Val 1.4494 | Dice 0.1094 | 275.7s
+[2026-05-09 17:51:23] INFO LOOCV –   Epoch   4/50 | Train 1.5833 | Val 1.4107 | Dice 0.0766 | 249.8s
+[2026-05-09 17:55:59] INFO LOOCV –   Epoch   5/50 | Train 1.5488 | Val 1.4249 | Dice 0.0371 | 275.3s
+[2026-05-09 18:01:08] INFO LOOCV –   Epoch   6/50 | Train 1.3329 | Val 1.1839 | Dice 0.1206 | 309.7s
+[2026-05-09 18:05:21] INFO LOOCV –   Epoch   7/50 | Train 1.3242 | Val 1.2534 | Dice 0.0532 | 252.3s
+[2026-05-09 18:09:27] INFO LOOCV –   Epoch   8/50 | Train 1.3334 | Val 1.3570 | Dice 0.0744 | 245.7s
+[2026-05-09 18:13:52] INFO LOOCV –   Epoch   9/50 | Train 1.2449 | Val 1.1002 | Dice 0.1996 | 265.2s
+[2026-05-09 18:17:38] INFO LOOCV –   Epoch  10/50 | Train 1.2635 | Val 1.1217 | Dice 0.0717 | 225.6s
+[2026-05-09 18:21:17] INFO LOOCV –   Epoch  11/50 | Train 1.2142 | Val 1.2476 | Dice 0.0823 | 218.8s
+[2026-05-09 18:25:31] INFO LOOCV –   Epoch  12/50 | Train 1.2083 | Val 1.0953 | Dice 0.1217 | 254.3s
+[2026-05-09 18:29:42] INFO LOOCV –   Epoch  13/50 | Train 1.1971 | Val 1.1026 | Dice 0.1526 | 250.8s
+[2026-05-09 18:34:24] INFO LOOCV –   Epoch  14/50 | Train 1.1825 | Val 1.0466 | Dice 0.1258 | 281.8s
+[2026-05-09 18:38:35] INFO LOOCV –   Epoch  15/50 | Train 1.1352 | Val 1.0857 | Dice 0.1060 | 250.7s
+[2026-05-09 18:43:43] INFO LOOCV –   Epoch  16/50 | Train 1.1629 | Val 1.1144 | Dice 0.1812 | 308.2s
+[2026-05-09 18:48:17] INFO LOOCV –   Epoch  17/50 | Train 1.1582 | Val 1.1720 | Dice 0.1675 | 273.8s
+[2026-05-09 18:51:32] INFO LOOCV –   Epoch  18/50 | Train 1.0880 | Val 0.9989 | Dice 0.1594 | 194.9s
+[2026-05-09 18:56:31] INFO LOOCV –   Epoch  19/50 | Train 1.1086 | Val 1.2409 | Dice 0.2794 | 299.6s
+[2026-05-09 19:00:53] INFO LOOCV –   Epoch  20/50 | Train 1.1018 | Val 1.0033 | Dice 0.2619 | 261.2s
+[2026-05-09 19:05:20] INFO LOOCV –   Epoch  21/50 | Train 1.0989 | Val 0.9636 | Dice 0.2483 | 266.6s
+[2026-05-09 19:09:23] INFO LOOCV –   Epoch  22/50 | Train 1.0850 | Val 0.9665 | Dice 0.2057 | 243.3s
+[2026-05-09 19:13:46] INFO LOOCV –   Epoch  23/50 | Train 1.0570 | Val 0.9492 | Dice 0.2597 | 262.9s
+[2026-05-09 19:18:04] INFO LOOCV –   Epoch  24/50 | Train 1.0385 | Val 0.9548 | Dice 0.2696 | 257.9s
+[2026-05-09 19:22:08] INFO LOOCV –   Epoch  25/50 | Train 1.0756 | Val 0.9296 | Dice 0.3772 | 244.5s
+[2026-05-09 19:26:09] INFO LOOCV –   Epoch  26/50 | Train 1.0258 | Val 0.9576 | Dice 0.3798 | 240.4s
+[2026-05-09 19:30:11] INFO LOOCV –   Epoch  27/50 | Train 1.0213 | Val 0.9487 | Dice 0.4576 | 241.4s
+[2026-05-09 19:34:37] INFO LOOCV –   Epoch  28/50 | Train 1.0403 | Val 0.9942 | Dice 0.2645 | 265.2s
+[2026-05-09 19:38:39] INFO LOOCV –   Epoch  29/50 | Train 1.0018 | Val 0.9227 | Dice 0.2928 | 242.6s
+[2026-05-09 19:42:53] INFO LOOCV –   Epoch  30/50 | Train 1.0251 | Val 0.9230 | Dice 0.3174 | 253.6s
+[2026-05-09 19:47:33] INFO LOOCV –   Epoch  31/50 | Train 1.0352 | Val 0.9503 | Dice 0.2233 | 279.9s
+[2026-05-09 19:51:35] INFO LOOCV –   Epoch  32/50 | Train 0.9803 | Val 0.9361 | Dice 0.4602 | 242.5s
+[2026-05-09 19:55:48] INFO LOOCV –   Epoch  33/50 | Train 0.9769 | Val 0.9446 | Dice 0.2512 | 252.4s
+[2026-05-09 20:00:18] INFO LOOCV –   Epoch  34/50 | Train 1.0712 | Val 1.0210 | Dice 0.3237 | 269.7s
+[2026-05-09 20:04:19] INFO LOOCV –   Epoch  35/50 | Train 1.0064 | Val 0.9540 | Dice 0.3204 | 240.5s
+[2026-05-09 20:08:50] INFO LOOCV –   Epoch  36/50 | Train 0.9850 | Val 0.8731 | Dice 0.4292 | 271.2s
+[2026-05-09 20:12:44] INFO LOOCV –   Epoch  37/50 | Train 1.0222 | Val 1.0803 | Dice 0.2047 | 233.8s
+[2026-05-09 20:16:21] INFO LOOCV –   Epoch  38/50 | Train 0.9877 | Val 0.9453 | Dice 0.4967 | 217.7s
+[2026-05-09 20:21:07] INFO LOOCV –   Epoch  39/50 | Train 1.0057 | Val 0.9410 | Dice 0.6019 | 285.1s
+[2026-05-09 20:25:48] INFO LOOCV –   Epoch  40/50 | Train 0.9630 | Val 0.9514 | Dice 0.5353 | 280.2s
+[2026-05-09 20:31:44] INFO LOOCV –   Epoch  41/50 | Train 0.9564 | Val 0.8426 | Dice 0.3208 | 356.3s
+[2026-05-09 20:35:56] INFO LOOCV –   Epoch  42/50 | Train 1.0350 | Val 0.9745 | Dice 0.4429 | 252.1s
+[2026-05-09 20:39:35] INFO LOOCV –   Epoch  43/50 | Train 1.0006 | Val 0.9469 | Dice 0.4457 | 219.2s
+[2026-05-09 20:43:16] INFO LOOCV –   Epoch  44/50 | Train 0.9599 | Val 0.9915 | Dice 0.5070 | 220.6s
+[2026-05-09 20:45:33] INFO LOOCV –   Epoch  45/50 | Train 0.9618 | Val 0.9055 | Dice 0.6631 | 137.5s
+[2026-05-09 20:48:51] INFO LOOCV –   Epoch  46/50 | Train 0.9682 | Val 0.8887 | Dice 0.6641 | 197.3s
+[2026-05-09 20:51:46] INFO LOOCV –   Epoch  47/50 | Train 0.9912 | Val 1.0412 | Dice 0.3711 | 174.8s
+[2026-05-09 20:55:52] INFO LOOCV –   Epoch  48/50 | Train 1.0340 | Val 0.9986 | Dice 0.4909 | 245.9s
+[2026-05-09 21:11:51] INFO LOOCV –   Epoch  49/50 | Train 1.0160 | Val 1.0282 | Dice 0.4319 | 959.3s
+[2026-05-09 21:14:46] INFO LOOCV –   Epoch  50/50 | Train 1.0233 | Val 0.9507 | Dice 0.5110 | 174.4s
+[2026-05-09 21:14:47] INFO LOOCV – 
+=======================================================
+[2026-05-09 21:14:47] INFO LOOCV – LOOCV Summary
+[2026-05-09 21:14:47] INFO LOOCV – =======================================================
+[2026-05-09 21:14:47] INFO LOOCV –   Fold 1: best mean Dice = 0.7978
+[2026-05-09 21:14:47] INFO LOOCV –   Fold 2: best mean Dice = 0.8834
+[2026-05-09 21:14:47] INFO LOOCV –   Fold 3: best mean Dice = 0.6032
+[2026-05-09 21:14:47] INFO LOOCV –   Fold 4: best mean Dice = 0.8014
+[2026-05-09 21:14:47] INFO LOOCV –   Fold 5: best mean Dice = 0.6641
+[2026-05-09 21:14:47] INFO LOOCV –   Overall CV Dice: 0.7500
+[2026-05-09 21:14:47] INFO LOOCV – 
+Per-class Dice (averaged over folds):
+[2026-05-10 14:35:31] INFO LOOCV – Device: cuda
+[2026-05-10 14:35:31] INFO LOOCV – Model : resunet3d
+[2026-05-10 14:35:31] INFO LOOCV – Loss  : combined
+[2026-05-10 14:35:31] INFO LOOCV – 
+=======================================================
+[2026-05-10 14:35:31] INFO LOOCV – Fold  val=1  |  train=[2, 3, 4, 5]
+[2026-05-10 14:35:31] INFO LOOCV – =======================================================
+[2026-05-10 14:35:37] INFO LOOCV –   Model: resunet3d | params: 22.93M
+[2026-05-10 14:39:03] INFO LOOCV –   Epoch   1/50 | Train 1.8244 | Val 1.3358 | Dice 0.0432 | 205.9s
+[2026-05-10 14:43:44] INFO LOOCV –   Epoch   2/50 | Train 1.4816 | Val 1.0501 | Dice 0.1133 | 280.3s
+[2026-05-10 14:48:53] INFO LOOCV –   Epoch   3/50 | Train 1.3274 | Val 1.0983 | Dice 0.1260 | 308.2s
+[2026-05-10 14:54:14] INFO LOOCV –   Epoch   4/50 | Train 1.1899 | Val 1.0927 | Dice 0.1523 | 321.1s
+[2026-05-10 14:59:08] INFO LOOCV –   Epoch   5/50 | Train 1.1000 | Val 0.8459 | Dice 0.1732 | 293.5s
+[2026-05-10 15:03:04] INFO LOOCV –   Epoch   6/50 | Train 1.0519 | Val 1.0186 | Dice 0.0520 | 235.3s
+[2026-05-10 15:06:15] INFO LOOCV –   Epoch   7/50 | Train 1.1601 | Val 0.8836 | Dice 0.1108 | 191.4s
+[2026-05-10 15:09:41] INFO LOOCV –   Epoch   8/50 | Train 1.0071 | Val 0.8331 | Dice 0.0313 | 205.7s
