@@ -123,12 +123,4 @@ Switch model via `--model` flag or `config.yaml`.
 | 7 | Cerebellum |
 | 8 | Brainstem |
 
----
 
-## Submission Checklist
-
-- [ ] `outputs/` — predictions on all 5 training subjects
-- [ ] `logs/` — TensorBoard logs with timestamps
-- [ ] `outputs/figures/` — all visualisation figures
-- [ ] `report/report.pdf` — 6-page double-column LaTeX report
-- [ ] Zip everything **except** model weights and raw data
