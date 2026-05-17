@@ -101,7 +101,7 @@ python inference.py \
 
 | Model | Description | Params (base_filters=32) |
 |-------|-------------|--------------------------|
-| `unet3d` | Vanilla 3D U-Net (baseline) | ~19M |
+| `unet3d` | 3D U-Net (baseline) | ~19M |
 | `resunet3d` | Residual blocks in encoder | ~19M |
 | `attunet3d` | Attention gates on skip connections | ~20M |
 
